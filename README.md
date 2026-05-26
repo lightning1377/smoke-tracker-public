@@ -19,19 +19,60 @@ Raw English app captures are included in [media](./media).
 
 ### Phone
 
-| Home                                                  | Analytics                                                       | Logs                                                  | Targets                                                     |
-| ----------------------------------------------------- | --------------------------------------------------------------- | ----------------------------------------------------- | ----------------------------------------------------------- |
-| ![Phone home screen](./media/phone_en_home_light.png) | ![Phone analytics screen](./media/phone_en_analytics_light.png) | ![Phone logs screen](./media/phone_en_logs_light.png) | ![Phone targets screen](./media/phone_en_targets_light.png) |
+<table>
+  <thead>
+    <tr>
+      <th width="25%">Home</th>
+      <th width="25%">Analytics</th>
+      <th width="25%">Logs</th>
+      <th width="25%">Targets</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><img src="./media/phone_en_home_light.png" alt="Phone home screen" width="100%"></td>
+      <td><img src="./media/phone_en_analytics_light.png" alt="Phone analytics screen" width="100%"></td>
+      <td><img src="./media/phone_en_logs_light.png" alt="Phone logs screen" width="100%"></td>
+      <td><img src="./media/phone_en_targets_light.png" alt="Phone targets screen" width="100%"></td>
+    </tr>
+  </tbody>
+</table>
 
-| Items                                                   | Widgets                                                     | Games                                                   | Dark Home                                                 |
-| ------------------------------------------------------- | ----------------------------------------------------------- | ------------------------------------------------------- | --------------------------------------------------------- |
-| ![Phone items screen](./media/phone_en_items_light.png) | ![Phone widgets screen](./media/phone_en_widgets_light.png) | ![Phone games screen](./media/phone_en_games_light.png) | ![Phone dark home screen](./media/phone_en_home_dark.png) |
+<table>
+  <thead>
+    <tr>
+      <th width="25%">Items</th>
+      <th width="25%">Widgets</th>
+      <th width="25%">Games</th>
+      <th width="25%">Dark Home</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><img src="./media/phone_en_items_light.png" alt="Phone items screen" width="100%"></td>
+      <td><img src="./media/phone_en_widgets_light.png" alt="Phone widgets screen" width="100%"></td>
+      <td><img src="./media/phone_en_games_light.png" alt="Phone games screen" width="100%"></td>
+      <td><img src="./media/phone_en_home_dark.png" alt="Phone dark home screen" width="100%"></td>
+    </tr>
+  </tbody>
+</table>
 
 ### Tablet
 
-| Home                                                    | Games                                                     |
-| ------------------------------------------------------- | --------------------------------------------------------- |
-| ![Tablet home screen](./media/tablet_en_home_light.png) | ![Tablet games screen](./media/tablet_en_games_light.png) |
+<table>
+  <thead>
+    <tr>
+      <th width="50%">Home</th>
+      <th width="50%">Games</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><img src="./media/tablet_en_home_light.png" alt="Tablet home screen" width="100%"></td>
+      <td><img src="./media/tablet_en_games_light.png" alt="Tablet games screen" width="100%"></td>
+    </tr>
+  </tbody>
+</table>
 
 ## Technical Signals
 
